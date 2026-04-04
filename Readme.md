@@ -15,9 +15,9 @@ L'application permet de **saisir des informations personnelles** via un formulai
 
 ## Captures d'écran
 
-Application en cours d’exécution – Formulaire et récapitulatif 
-![Etape 6 Envoyer](images/Etape%206%20Envoyer%20et%20affiche%20le%20récap..png)
-![Etape 6  Retour](images/Etape%206%20%20Retour%20on%20revient%20au%20formulaire..png)
+<img width="260" height="448" alt="Etape 6 Envoyer et affiche le récap" src="https://github.com/user-attachments/assets/14eca8e5-554c-455e-a7bf-7b9eac1cdac8" />
+<img width="260" height="464" alt="Etape 6  Retour on revient au formulaire" src="https://github.com/user-attachments/assets/8079b936-4ef0-496d-b236-1416a04f6bfe" />
+
 
 ```
 
